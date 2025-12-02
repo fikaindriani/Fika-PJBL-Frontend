@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Pemandangan</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('bg 2.jpeg') no-repeat center center/cover;
+    color: white;
+    min-height: 100vh;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 28px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    animation: fadeDown 1s;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 0 20px 40px;
+    animation: fadeIn 1s;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.7);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Tambahan tombol kembali tanpa mengubah gaya lain */
+  .back-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 40px;
+    padding: 10px 20px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+
+  .back-btn:hover {
+    background: rgba(0,0,0,0.8);
+    transform: scale(1.05);
+  }
+</style>
+</head>
+<body>
+
+<h1>Galeri Pemandangan Maluku</h1>
+
+<div class="gallery">
+  <img src="Benteng Belgica, Banda Neira, Maluku Tengah (1).jpeg" alt="Pemandangan 1">
+  <img src="Benteng Tahula, Tidore, Maluku Utara.jpeg" alt="Pemandangan 2">
+  <img src="Gunung Api Volcano, Banda Islands, Indonesia Stock Image - Image of blue, mountain_ 8265357.jpeg" alt="Pemandangan 3">
+  <img src="Escape To Moluccas Pantai Ora, Taman Nasional Manusela August 13 - 18, 2013 Link _ http___triptr_us_sD.jpeg" alt="Pemandangan 4">
+  <img src="Ora Beach, Maluku, Indonesia.jpeg" alt="Pemandangan 5">
+  <img src="Tiga Island, Ambon, Maluku, Indonesia.jpeg" alt="Pemandangan 6">
+  <img src="Maluku Utara.jpeg" alt="Pemandangan 7">
+  <img src="Maluku.jpeg" alt="Pemandangan 8">
+  <img src="halmahera.jpg" alt="Pemandangan 9">
+  <img src="Kei Islands, Maluku.jpeg" alt="Pemandangan 10">
+  <img src="Agendakan Kunjungan ke Maluku Utara, Menteri Nusron Komitmen Kawal Sinergi Jajaran di Moloku Kie ___.jpeg" alt="Pemandangan 11">
+  <img src="ternate.jpg" alt="Pemandangan 12">
+  <img src="durstade.jpeg" alt="Pemandangan 13">
+  <img src="nasau.jpeg" alt="Pemandangan 14">
+  <img src="misol.jpeg" alt="Pemandangan 15">
+  <img src="amsterdam.jpeg" alt="Pemandangan 16">
+  <img src="Escape To Moluccas Pantai Ora, Taman Nasional Manusela August 13 - 18, 2013 Link _ http___triptr_us_sD.jpg" alt="Pemandangan 17">
+  <img src="Ora beach_seram island of heaven.jpg" alt="Pemandangan 18">
+  <img src="Sailing Through Indonesia (1).jpg" alt="Pemandangan 19">
+  <img src="Raja Ampat, Indonézia.jpg" alt="Pemandangan 20">
+</div>
+
+
+<a href="1.html" class="back-btn">← Kembali</a>
+
+</body>
+</html>

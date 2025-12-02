@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Terjun Hoko – Keindahan Alam Maluku Tenggara</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('Air-Terjun-Hoko.jpg') no-repeat center center/cover;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    margin-top: 40px;
+    font-size: 26px;
+    font-weight: 600;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    animation: slideDown 1.2s ease-out;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    max-width: 900px;
+    flex-wrap: wrap;
+    animation: fadeUp 1.3s ease-out;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .text-box {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(6px);
+    color: #111;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    max-width: 450px;
+    line-height: 1.6;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transform: translateY(0);
+    transition: transform 0.3s ease;
+  }
+
+  .text-box:hover {
+    transform: translateY(-5px);
+  }
+
+  .text-box p {
+    margin-bottom: 15px;
+  }
+
+  .image-box img {
+    width: 350px;
+    height: 230px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .image-box img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255,255,255,0.5);
+  }
+
+  .back-btn {
+    margin-top: 50px;
+    padding: 12px 40px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+    animation: fadeUp 1.5s ease-out;
+  }
+
+  .back-btn:hover {
+    background: rgba(255,255,255,0.5);
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 768px) {
+    .content {
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .image-box img {
+      width: 80%;
+      height: auto;
+    }
+
+    .text-box {
+      width: 85%;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <h1>Air Terjun Hoko – Surga Tersembunyi di Maluku Tenggara</h1>
+
+  <div class="content">
+    <div class="text-box">
+      <p><b>Air Terjun Hoko</b> adalah salah satu destinasi alam paling indah di Kei Besar, Maluku Tenggara. Air terjun ini terkenal dengan aliran air jernih yang turun dari tebing batu kapur alami.</p>
+      <p>Suasana sekitarnya masih sangat alami, dikelilingi pepohonan hijau dan udara yang sejuk sehingga membuat tempat ini cocok untuk menenangkan diri.</p>
+      <p>Jernihnya air di kolam alami bawah air terjun membuat banyak wisatawan datang untuk berenang atau sekadar menikmati ketenangan alam.</p>
+      <p><b>Air Terjun Hoko</b> menjadi pilihan sempurna bagi pecinta wisata alam yang ingin menyaksikan keindahan Maluku dari sisi yang lebih tenang dan alami.</p>
+    </div>
+
+    <div class="image-box">
+      <img src="Air-Terjun-Hoko.jpg" alt="Air Terjun Hoko">
+    </div>
+  </div>
+
+  <button class="back-btn" onclick="window.location.href='alam.html'">← Kembali ke Semua Destinasi</button>
+
+</body>
+</html>

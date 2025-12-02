@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pantai Ora – Permata di Timur Indonesia</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('bg.jpeg') no-repeat center center/cover;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    margin-top: 40px;
+    font-size: 26px;
+    font-weight: 600;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    animation: slideDown 1.2s ease-out;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    max-width: 900px;
+    flex-wrap: wrap;
+    animation: fadeUp 1.3s ease-out;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .text-box {
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(6px);
+    color: #111;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    max-width: 450px;
+    line-height: 1.6;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transform: translateY(0);
+    transition: transform 0.3s ease;
+  }
+
+  .text-box:hover {
+    transform: translateY(-5px);
+  }
+
+  .text-box p {
+    margin-bottom: 15px;
+  }
+
+  .image-box img {
+    width: 350px;
+    height: 230px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .image-box img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255,255,255,0.5);
+  }
+
+  .back-btn {
+    margin-top: 50px;
+    padding: 12px 40px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+    animation: fadeUp 1.5s ease-out;
+  }
+
+  .back-btn:hover {
+    background: rgba(255,255,255,0.5);
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 768px) {
+    .content {
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .image-box img {
+      width: 80%;
+      height: auto;
+    }
+
+    .text-box {
+      width: 85%;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <h1>Ternate–Tidore: The Twin Islands</h1>
+
+  <div class="content">
+    <div class="text-box">
+  <p><b>Pulau Ternate dan Tidore</b> merupakan dua pulau bersejarah yang terletak di Maluku Utara, Indonesia. Keduanya dikenal sebagai pusat perdagangan rempah-rempah pada masa kejayaan Kesultanan Ternate dan Kesultanan Tidore.</p>
+  <p>Pulau Ternate memiliki Gunung Gamalama yang megah di tengah pulau, sedangkan Pulau Tidore memiliki Gunung Kie Matubu yang menjadi ikon keindahan alamnya.</p>
+  <p>Kedua pulau ini menyimpan peninggalan sejarah seperti benteng, istana kesultanan, dan masjid tua yang masih berdiri kokoh hingga kini.</p>
+  <p>Selain nilai sejarahnya, panorama alam dan laut di sekitar Ternate dan Tidore menjadikannya destinasi wisata favorit yang memadukan keindahan alam dan jejak sejarah Nusantara.</p>
+</div>
+
+    <div class="image-box">
+      <img src="ternate.jpg" alt="Ternate">
+    </div>
+  </div>
+
+  <button class="back-btn" onclick="window.location.href='alam.html'">← Kembali ke Semua Destinasi</button>
+
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinasi Maluku</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('bg 2.jpeg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    margin-top: 30px;
+    font-size: 22px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    animation: fadeInDown 1s ease;
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px 60px;
+    animation: fadeIn 1.2s ease;
+  }
+
+  .card {
+    width: 250px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    backdrop-filter: blur(3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  }
+
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+  }
+
+  .btn-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  button, .btn-detail-link {
+    border: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+
+  .btn-detail, .btn-detail-link {
+    background: #2e8b57;
+  }
+
+  .btn-detail:hover, .btn-detail-link:hover {
+    background: #256b45;
+  }
+
+  .btn-fav {
+    background: #3cb371;
+  }
+
+  .btn-fav:hover {
+    background: #2e8b57;
+  }
+
+  .btn-fav.active {
+    background: #ff69b4;
+  }
+
+  .fav-btn-main, .back-btn {
+    background: rgba(255,255,255,0.3);
+    color: white;
+    padding: 10px 40px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    backdrop-filter: blur(5px);
+    transition: background 0.3s ease;
+    margin: 20px 0 40px;
+  }
+
+  .fav-btn-main:hover, .back-btn:hover {
+    background: rgba(255,255,255,0.5);
+  }
+
+  #favSection {
+    display: none;
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 0.7s ease;
+  }
+
+  #favSection.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  #mainSection {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.7s ease;
+  }
+
+  #mainSection.hide {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  .empty {
+    margin-top: 50px;
+    font-size: 18px;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<h1>🌿 Explore the Natural Wonders of Maluku: 8 Must-Visit Nature Destinations</h1>
+
+<div class="container" id="mainSection">
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <img src="Ora Beach, Maluku, Indonesia.jpeg" alt="Pantai Ora">
+    <h3>Pantai Ora – Pulau Seram</h3>
+    <div class="btn-container">
+      <a href="ora.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Pantai Ora – Pulau Seram','Ora Beach, Maluku, Indonesia.jpeg','ora.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <img src="ternate.jpg" alt="Ternate Tidore">
+    <h3>Pulau Ternate dan Tidore</h3>
+    <div class="btn-container">
+      <a href="ternate.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Pulau Ternate dan Tidore','ternate.jpg','ternate.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <img src="misol.jpeg" alt="Misool">
+    <h3>Misool Eco Resort</h3>
+    <div class="btn-container">
+      <a href="misool.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Misool Eco Resort','misol.jpeg','misool.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card">
+    <img src="banda neira.jpeg" alt="Banda Neira">
+    <h3>Banda Neira</h3>
+    <div class="btn-container">
+      <a href="banda.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Banda Neira','banda neira.jpeg','banda.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="card">
+    <img src="halmahera.jpg" alt="Pulau Halmahera">
+    <h3>Pulau Halmahera</h3>
+    <div class="btn-container">
+      <a href="halmahera.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Pulau Halmahera','halmahera.jpg','halmahera.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 6 -->
+  <div class="card">
+    <img src="Kei Islands, Maluku.jpeg" alt="Pulau Kei">
+    <h3>Pulau Kei (Maluku Tenggara)</h3>
+    <div class="btn-container">
+      <a href="kei.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Pulau Kei (Maluku Tenggara)','Kei Islands, Maluku.jpeg','kei.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 7 — DANAU RANA -->
+  <div class="card">
+    <img src="Menikmati Keindahan dan Kesejukan Danau Rana Mese di Matim (2).jpg" alt="Danau Rana">
+    <h3>Danau Rana – Pulau Seram</h3>
+    <div class="btn-container">
+      <a href="rana.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Danau Rana – Pulau Seram','Menikmati Keindahan dan Kesejukan Danau Rana Mese di Matim (2).jpg','rana.html', this)">Favorit</button>
+    </div>
+  </div>
+
+  <!-- CARD 8 — AIR TERJUN HOKO -->
+  <div class="card">
+    <img src="Air-Terjun-Hoko.jpg" alt="Air Terjun Hoko">
+    <h3>Air Terjun Hoko – Kepulauan Kei</h3>
+    <div class="btn-container">
+      <a href="hoko.html" class="btn-detail-link">Detail</a>
+      <button class="btn-fav" onclick="addFav('Air Terjun Hoko – Kepulauan Kei','OIP.jpg','hoko.html', this)">Favorit</button>
+    </div>
+  </div>
+
+</div>
+
+<a href="1.html" class="back-btn">⬅ Kembali</a>
+
+<div id="favSection">
+  <div class="container" id="favContainer"></div>
+  <p class="empty" id="emptyMsg">Belum ada destinasi favorit 😢</p>
+  <button class="back-btn" onclick="toggleFav()">⬅ Kembali ke Semua Destinasi</button>
+</div>
+
+<button class="fav-btn-main" onclick="toggleFav()">Destinasi Favorit 💜</button>
+
+<script>
+  let favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+  let showingFav = false;
+
+  function addFav(title, img, link, btn) {
+    if (!title || !img || !link) return alert("Data destinasi tidak valid!");
+
+    if (!favorites.some(item => item.title === title)) {
+      favorites.push({ title, img, link });
+      localStorage.setItem('favorites', JSON.stringify(favorites));
+      alert(title + ' ditambahkan ke favorit 💜');
+      if (btn) btn.classList.add('active');
+    } else {
+      alert(title + ' sudah ada di favorit!');
+    }
+  }
+
+  function removeFav(title) {
+    favorites = favorites.filter(item => item.title !== title);
+    localStorage.setItem('favorites', JSON.stringify(favorites));
+    renderFavorites();
+
+    const allFavBtns = document.querySelectorAll('.card .btn-fav');
+    allFavBtns.forEach(btn => {
+      if (btn.getAttribute('onclick')?.includes(title)) {
+        btn.classList.remove('active');
+      }
+    });
+  }
+
+  function renderFavorites() {
+    const container = document.getElementById('favContainer');
+    const empty = document.getElementById('emptyMsg');
+    container.innerHTML = '';
+
+    if (favorites.length === 0) {
+      empty.style.display = 'block';
+      return;
+    }
+
+    empty.style.display = 'none';
+    favorites.forEach(f => {
+      if (!f.title || !f.img || !f.link) return;
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <img src="${f.img}" alt="${f.title}">
+        <h3>${f.title}</h3>
+        <div class="btn-container">
+          <a href="${f.link}" class="btn-detail-link">Detail</a>
+          <button class="btn-fav" onclick="removeFav('${f.title}')">Hapus</button>
+        </div>
+      `;
+      container.appendChild(card);
+    });
+  }
+
+  function toggleFav() {
+    const main = document.getElementById('mainSection');
+    const fav = document.getElementById('favSection');
+
+    if (!showingFav) {
+      main.classList.add('hide');
+      setTimeout(() => {
+        main.style.display = 'none';
+        fav.style.display = 'block';
+        setTimeout(() => fav.classList.add('show'), 50);
+        renderFavorites();
+      }, 500);
+      showingFav = true;
+    } else {
+      fav.classList.remove('show');
+      setTimeout(() => {
+        fav.style.display = 'none';
+        main.style.display = 'flex';
+        setTimeout(() => main.classList.remove('hide'), 50);
+      }, 500);
+      showingFav = false;
+    }
+  }
+
+  window.onload = () => {
+    favorites.forEach(f => {
+      const btns = document.querySelectorAll('.card .btn-fav');
+      btns.forEach(btn => {
+        if (btn.getAttribute('onclick')?.includes(f.title)) {
+          btn.classList.add('active');
+        }
+      });
+    });
+  };
+</script>
+
+</body>
+</html>
